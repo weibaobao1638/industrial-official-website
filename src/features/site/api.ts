@@ -34,6 +34,8 @@ const SITE_SETTINGS_FIELDS = [
   'about_image_1.id',
   'about_image_2.id',
   'about_image_3.id',
+  'about_image_4.id',
+  'about_image_5.id',
   'email',
   'phone',
   'whatsapp',
@@ -88,7 +90,7 @@ function mapSiteSettings(item: DirectusSiteSettingsItem, locale: Locale): SiteSe
   const logoHeight = typeof item.logo === 'string' ? null : item.logo?.height ?? null;
   const faviconUrl =
     typeof item.favicon === 'string' ? getDirectusAssetUrl(item.favicon) : getDirectusAssetUrl(item.favicon?.id);
-  const aboutImages = [item.about_image_1, item.about_image_2, item.about_image_3]
+  const aboutImages = [item.about_image_1, item.about_image_2, item.about_image_3, item.about_image_4, item.about_image_5]
     .map((field) => getDirectusAssetUrl(typeof field === 'string' ? field : field?.id))
     .filter((url): url is string => Boolean(url));
 

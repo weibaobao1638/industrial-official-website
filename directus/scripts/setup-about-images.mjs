@@ -7,7 +7,7 @@
 const BASE_URL = process.env.DIRECTUS_URL || 'http://127.0.0.1:8055';
 const TOKEN = process.env.ADMIN_TOKEN || process.env.DIRECTUS_ADMIN_TOKEN || '';
 
-const FIELDS = ['about_image_1', 'about_image_2', 'about_image_3'];
+const FIELDS = ['about_image_1', 'about_image_2', 'about_image_3', 'about_image_4', 'about_image_5'];
 
 async function api(method, endpoint, body) {
   const response = await fetch(`${BASE_URL}${endpoint}`, {

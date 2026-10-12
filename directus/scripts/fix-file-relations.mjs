@@ -71,6 +71,8 @@ for (const [collection, field] of [
   ['site_settings', 'about_image_1'],
   ['site_settings', 'about_image_2'],
   ['site_settings', 'about_image_3'],
+  ['site_settings', 'about_image_4'],
+  ['site_settings', 'about_image_5'],
   ['inquiries', 'attachment'],
 ]) {
   await ensureRelation(collection, field);

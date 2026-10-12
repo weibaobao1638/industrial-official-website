@@ -147,6 +147,8 @@ export type DirectusSiteSettingsItem = {
   about_image_1?: { id?: string } | string | null;
   about_image_2?: { id?: string } | string | null;
   about_image_3?: { id?: string } | string | null;
+  about_image_4?: { id?: string } | string | null;
+  about_image_5?: { id?: string } | string | null;
   email?: string;
   phone?: string;
   whatsapp?: string;
